@@ -55,7 +55,7 @@ I consistently document what I learn and build.
 
 ## 🎯 Goal
 
-To become a skilled cybersecurity professional and contribute as a Microsoft Student Ambassador.
+To become a skilled cybersecurity professional .
 
 ---
 
